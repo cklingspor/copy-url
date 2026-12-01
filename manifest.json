@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Copy URL",
+  "version": "1.0.0",
+  "description": "Copy the current tab URL with a keyboard shortcut.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "copy-url": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+C",
+        "mac": "Command+Shift+C"
+      },
+      "description": "Copy current tab URL"
+    }
+  }
+}
